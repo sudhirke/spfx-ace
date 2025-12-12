@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/adaptive-card-extension-manifest.schema.json",
+  "id": "af7140b1-9dd6-42f8-8833-377937067cc9",
+  "alias": "SpxHelloAceAdaptiveCardExtension",
+  "componentType": "AdaptiveCardExtension",
+
+  "version": "*",
+  "manifestVersion": 2,
+
+  "requiresCustomScript": false,
+  "supportedHosts": ["Dashboard"],
+  "preconfiguredEntries": [
+    {
+      "groupId": "bd067b1e-3ad5-4d5d-a5fe-505f07d7f59c",
+      "group": { "default": "Dashboard" },
+      "title": { "default": "SPXPERT Hello ACE" },
+      "description": { "default": "Updates and news about migration project." },
+      "iconImageUrl": "https://res.cdn.office.net/files/fabric-cdn-prod_20240610.001/assets/brand-icons/product-monoline/svg/vivaconnections_32x1.svg",
+      "properties": {
+        "title": "SPXPERT Solutions",
+        "listId": "%7B87f3613f-a26f-4111-b59f-0a799f9b3ff6%7D"
+      },
+      "cardSize": "Large"
+    }
+  ]
+}

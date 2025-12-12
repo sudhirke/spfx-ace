@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "-client-side-solution",
+    "id": "18ebbfe4-dbd6-4d83-ab85-c7b5be818603",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.0-rc.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": ". description"
+      },
+      "longDescription": {
+        "default": ". description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": " Feature",
+        "description": "The feature that activates elements of the  solution.",
+        "id": "9d8c9d58-ad8e-4d69-aa32-0fc3fef73267",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/.sppkg"
+  }
+}

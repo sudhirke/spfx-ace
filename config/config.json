@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spx-hello-ace-adaptive-card-extension": {
+      "components": [
+        {
+          "entrypoint": "./lib/adaptiveCardExtensions/spxHelloAce/SpxHelloAceAdaptiveCardExtension.js",
+          "manifest": "./src/adaptiveCardExtensions/spxHelloAce/SpxHelloAceAdaptiveCardExtension.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SpxHelloAceAdaptiveCardExtensionStrings": "lib/adaptiveCardExtensions/spxHelloAce/loc/{locale}.js"
+  }
+}
